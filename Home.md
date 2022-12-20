@@ -1,3 +1,3 @@
 Welcome to the fun-CLI-utils wiki!
 
-the file cleaner will require .\<file>.ps1 -Path <file path> during the execution of the family
+this wiki will explain the tools if they require something else while running the command 
